@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СтройМастер — Строительная компания</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="/" class="logo">
+                <span class="logo__icon">🏗️</span>
+                <span class="logo__text">СтройМастер</span>
+            </a>
+            <nav class="nav">
+                <a href="/" class="nav__link active">Главная</a>
+                <a href="/services" class="nav__link">Услуги</a>
+                <a href="/contact" class="nav__link">Контакты</a>
+            </nav>
+            <div class="header__auth">
+                <% if (typeof user !== 'undefined' && user) { %>
+                    <span class="header__user">👤 <%= user.name %></span>
+                    <a href="/logout" class="btn btn--outline btn--small">Выход</a>
+                <% } else { %>
+                    <a href="/login" class="btn btn--outline btn--small">Вход</a>
+                    <a href="/register" class="btn btn--primary btn--small">Регистрация</a>
+                <% } %>
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__overlay"></div>
+            <div class="container hero__content">
+                <h1 class="hero__title">Строим надежно — живем комфортно</h1>
+                <p class="hero__subtitle">Профессиональное строительство жилых и коммерческих объектов с 2010 года</p>
+                <div class="hero__buttons">
+                    <a href="/services" class="btn btn--primary btn--large">Наши услуги</a>
+                    <a href="/contact" class="btn btn--outline btn--large">Заказать звонок</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <div class="features__grid">
+                    <div class="feature">
+                        <div class="feature__icon">🏆</div>
+                        <h3>Гарантия качества</h3>
+                        <p>Сертифицированные материалы и контроль на всех этапах</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">⏱️</div>
+                        <h3>Точно в срок</h3>
+                        <p>Сдаем объекты по договору без задержек</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature__icon">💰</div>
+                        <h3>Честная цена</h3>
+                        <p>Фиксированная смета без скрытых платежей</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-mini">
+            <div class="container">
+                <h2 class="section-title">Наши услуги</h2>
+                <div class="services-mini__grid">
+                    <div class="service-mini">
+                        <div class="service-mini__icon">🏢</div>
+                        <h3>Жилое строительство</h3>
+                        <p>Многоквартирные дома и жилые комплексы</p>
+                    </div>
+                    <div class="service-mini">
+                        <div class="service-mini__icon">🏭</div>
+                        <h3>Коммерческие объекты</h3>
+                        <p>Офисы, торговые центры, склады</p>
+                    </div>
+                    <div class="service-mini">
+                        <div class="service-mini__icon">🏡</div>
+                        <h3>Загородные дома</h3>
+                        <p>Коттеджи и таунхаусы под ключ</p>
+                    </div>
+                </div>
+                <div class="text-center mt-30">
+                    <a href="/services" class="btn btn--primary">Все услуги</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <h2>Готовы обсудить проект?</h2>
+                <p>Свяжитесь с нами для бесплатной консультации</p>
+                <a href="/contact" class="btn btn--primary btn--large">Связаться с нами</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__section">
+                <h4>СтройМастер</h4>
+                <p>Надежное строительство с 2010 года</p>
+            </div>
+            <div class="footer__section">
+                <h4>Навигация</h4>
+                <a href="/">Главная</a>
+                <a href="/services">Услуги</a>
+                <a href="/contact">Контакты</a>
+            </div>
+            <div class="footer__section">
+                <h4>Контакты</h4>
+                <p>📍 г. Москва, ул. Строителей, 15</p>
+                <p>📞 +7 (495) 123-45-67</p>
+                <p>✉️ info@stroymaster.ru</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">© 2026 СтройМастер</div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>
